@@ -1,0 +1,25 @@
+.container {
+   background-color: rgb(153, 112, 190);
+   width: 300px;
+   height: 150px;
+   padding-inline: 10px;
+}
+.input-container {
+   display: flex;
+   gap: 15px;
+}
+input {
+   width: 90px;
+   height: 20px;
+}
+p {
+   font-weight: bolder;
+}
+button {
+   padding: 5px;
+   background-color: rgb(139, 34, 238);
+   font-weight: bold;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
